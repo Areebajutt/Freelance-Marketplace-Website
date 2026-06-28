@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse premium services on Lumina. Find top designers, developers, copywriters, and marketers.">
+  <title>Browse Services | Lumina Marketplace</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="services">
+
+  <!-- Responsive Header / Navigation Bar -->
+  <header class="navbar" id="app-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Lumina<span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-links-menu">
+        <a href="index.html" class="nav-link" data-route="home">Home</a>
+        <a href="services.html" class="nav-link active" data-route="services">Browse Services</a>
+        <a href="about.html" class="nav-link" data-route="about">About Us</a>
+        <a href="contact.html" class="nav-link" data-route="contact">Contact</a>
+        <a href="profile.html" class="btn btn-secondary btn-sm" id="btn-seller-profile-shortcut" style="display: none;">My Seller Space</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Get Started</a>
+      </nav>
+      
+      <button class="hamburger" id="nav-hamburger-toggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 40px; text-align: left; max-width: 100%;">
+          <span class="section-tag">Marketplace</span>
+          <h2 class="section-title">Explore Services</h2>
+          <p class="section-desc">Compare services, reviews, and package structures instantly.</p>
+        </div>
+
+        <div class="services-layout">
+          <!-- Sidebar Filters -->
+          <aside class="filter-sidebar">
+            <div class="filter-section">
+              <h3 class="filter-title">Categories</h3>
+              <ul class="category-options" id="category-filter-list-element">
+                <li><button class="filter-btn active" data-category="all">All Categories <span class="count" id="count-all">0</span></button></li>
+                <li><button class="filter-btn" data-category="design">Design <span class="count" id="count-design">0</span></button></li>
+                <li><button class="filter-btn" data-category="development">Development <span class="count" id="count-development">0</span></button></li>
+                <li><button class="filter-btn" data-category="writing">Copywriting <span class="count" id="count-writing">0</span></button></li>
+                <li><button class="filter-btn" data-category="video">Video & Motion <span class="count" id="count-video">0</span></button></li>
+                <li><button class="filter-btn" data-category="marketing">Marketing <span class="count" id="count-marketing">0</span></button></li>
+              </ul>
+            </div>
+            
+            <div class="filter-section">
+              <h3 class="filter-title">Price Budget</h3>
+              <div class="range-inputs">
+                <input type="number" id="filter-price-min" placeholder="Min $" min="0">
+                <span>-</span>
+                <input type="number" id="filter-price-max" placeholder="Max $" min="0">
+              </div>
+            </div>
+            
+            <button class="btn btn-secondary btn-sm" id="btn-clear-filters" style="width: 100%; margin-top: 15px;">
+              <i class="fa-solid fa-rotate"></i> Reset Filters
+            </button>
+          </aside>
+
+          <!-- Main Listing Grid Area -->
+          <div class="services-main">
+            <div class="search-sort-bar">
+              <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="search-services-input" placeholder="Search by skills, title, keywords...">
+              </div>
+              
+              <select class="sort-select" id="sort-services-select">
+                <option value="default">Sort: Recommended</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </div>
+
+            <div class="results-count" id="results-count-text">Showing 0 services</div>
+            
+            <!-- Populated dynamically via app.js -->
+            <div class="services-grid" id="marketplace-services-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast-container" id="toast-notifications-container"></div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          Lumina<span class="logo-dot"></span>
+        </a>
+        <p>A hand-crafted creative marketplace connecting ambitious businesses with premium freelance professionals. Experience elite digital craftsmanship.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          <a href="#" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+      
+      <div>
+        <h4 class="footer-title">Marketplace</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="services.html?category=design">UI/UX Design</a></li>
+          <li><a href="services.html?category=development">Web Development</a></li>
+          <li><a href="services.html?category=writing">Copywriting</a></li>
+          <li><a href="services.html?category=video">Video & Motion</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html">Our Vetting Process</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+          <li><a href="contact.html">Career Openings</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Stay Updated</h4>
+        <div class="newsletter-form">
+          <p>Subscribe to our weekly creative digests, resources, and design trend audits.</p>
+          <form id="newsletter-form-element">
+            <div class="newsletter-input-group">
+              <input type="email" id="newsletter-email" placeholder="Enter your email" required aria-label="Email for Newsletter">
+              <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lumina Marketplace Inc. All rights reserved. Built with love by creators for creators.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="services.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lumina - Premium Creative Freelance Services Marketplace. Find high-quality UI/UX design, web development, copywriting, marketing, and video creation from top verified talent.">
+  <title>Lumina | Premium Creative Services Marketplace</title>
+  
+  <!-- FontAwesome Icons for modern aesthetic -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+  <!-- Responsive Header / Navigation Bar -->
+  <header class="navbar" id="app-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Lumina<span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-links-menu">
+        <a href="index.html" class="nav-link active" data-route="home">Home</a>
+        <a href="services.html" class="nav-link" data-route="services">Browse Services</a>
+        <a href="about.html" class="nav-link" data-route="about">About Us</a>
+        <a href="contact.html" class="nav-link" data-route="contact">Contact</a>
+        <a href="profile.html" class="btn btn-secondary btn-sm" id="btn-seller-profile-shortcut" style="display: none;">My Seller Space</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Get Started</a>
+      </nav>
+      
+      <button class="hamburger" id="nav-hamburger-toggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="main-content">
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <i class="fa-solid fa-sparkles"></i>
+            <span>Vetted creative experts on demand</span>
+          </div>
+          <h1 class="hero-title">
+            Connect with elite<br><span>freelance creators</span>
+          </h1>
+          <p class="hero-description">
+            Lumina bridges the gap between ambitious brands and world-class digital craftspeople. Discover pixel-perfect design, solid code, and compelling marketing strategy.
+          </p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary">
+              Explore Services <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="about.html" class="btn btn-secondary">Learn More</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>12K+</h3>
+              <p>Projects Done</p>
+            </div>
+            <div class="stat-item">
+              <h3>4.9★</h3>
+              <p>Client Satisfaction</p>
+            </div>
+            <div class="stat-item">
+              <h3>1hr</h3>
+              <p>Avg Response Time</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <div class="user-profile-summary">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Sophia Chen">
+                <div>
+                  <h4>Sophia Chen</h4>
+                  <p>React Developer & Architect</p>
+                </div>
+              </div>
+              <span class="badge-status">Active Now</span>
+            </div>
+            <div class="dashboard-graph-mock">
+              <div class="graph-bar" style="height: 60%;"></div>
+              <div class="graph-bar" style="height: 85%;"></div>
+              <div class="graph-bar" style="height: 45%;"></div>
+              <div class="graph-bar" style="height: 95%;"></div>
+              <div class="graph-bar" style="height: 75%;"></div>
+            </div>
+            <div class="dashboard-footer-stats">
+              <div class="mini-stat">
+                <h5>Completion</h5>
+                <p>99.2%</p>
+              </div>
+              <div class="mini-stat">
+                <h5>Rating</h5>
+                <p>4.8★ (98 reviews)</p>
+              </div>
+            </div>
+          </div>
+          <!-- Floating items for human aesthetic depth -->
+          <div class="floating-element float-1">
+            <div class="float-icon"><i class="fa-solid fa-check"></i></div>
+            <div class="float-info">
+              <h5>UI/UX Design Concept</h5>
+              <p>Approved by Client</p>
+            </div>
+          </div>
+          <div class="floating-element float-2">
+            <div class="float-icon"><i class="fa-solid fa-coins"></i></div>
+            <div class="float-info">
+              <h5>Earnings payout</h5>
+              <p>+$1,400.00 successfully cleared</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Quick links -->
+    <section class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Browse Markets</span>
+          <h2 class="section-title">Explore by category</h2>
+          <p class="section-desc">Find specialized solutions for your business growth needs.</p>
+        </div>
+        
+        <div class="categories-preview-grid">
+          <div class="category-card-preview" data-category="design">
+            <i class="fa-solid fa-palette"></i>
+            <h4>Design & Brand</h4>
+            <p>UI/UX, logos, style kits</p>
+          </div>
+          <div class="category-card-preview" data-category="development">
+            <i class="fa-solid fa-code"></i>
+            <h4>Development</h4>
+            <p>React websites, dashboards</p>
+          </div>
+          <div class="category-card-preview" data-category="writing">
+            <i class="fa-solid fa-pen-nib"></i>
+            <h4>Copywriting</h4>
+            <p>Sales copy, landing pages</p>
+          </div>
+          <div class="category-card-preview" data-category="video">
+            <i class="fa-solid fa-video"></i>
+            <h4>Video & Motion</h4>
+            <p>Cinematics, 3D logo reveals</p>
+          </div>
+          <div class="category-card-preview" data-category="marketing">
+            <i class="fa-solid fa-chart-line"></i>
+            <h4>Digital Marketing</h4>
+            <p>SEO audits, growth maps</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Services Section -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Top Gigs</span>
+          <h2 class="section-title">Featured premium services</h2>
+          <p class="section-desc">Hand-picked creative services delivered by top-rated professionals.</p>
+        </div>
+        
+        <!-- Populated dynamically via app.js -->
+        <div class="featured-grid" id="home-featured-services-container"></div>
+        
+        <div style="text-align: center;">
+          <a href="services.html" class="btn btn-secondary">
+            Browse All Services <i class="fa-solid fa-chevron-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <!-- Notification Overlay Structure for Toast UI -->
+  <div class="toast-container" id="toast-notifications-container"></div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          Lumina<span class="logo-dot"></span>
+        </a>
+        <p>A hand-crafted creative marketplace connecting ambitious businesses with premium freelance professionals. Experience elite digital craftsmanship.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          <a href="#" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+      
+      <div>
+        <h4 class="footer-title">Marketplace</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="services.html?category=design">UI/UX Design</a></li>
+          <li><a href="services.html?category=development">Web Development</a></li>
+          <li><a href="services.html?category=writing">Copywriting</a></li>
+          <li><a href="services.html?category=video">Video & Motion</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html">Our Vetting Process</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+          <li><a href="contact.html">Career Openings</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Stay Updated</h4>
+        <div class="newsletter-form">
+          <p>Subscribe to our weekly creative digests, resources, and design trend audits.</p>
+          <form id="newsletter-form-element">
+            <div class="newsletter-input-group">
+              <input type="email" id="newsletter-email" placeholder="Enter your email" required aria-label="Email for Newsletter">
+              <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lumina Marketplace Inc. All rights reserved. Built with love by creators for creators.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mock Database (loaded first) -->
+  <script src="services.js"></script>
+  <!-- Application Controller -->
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Lumina - Get in touch with our team for support, partnerships, or custom project inquiries.">
+  <title>Contact Us | Lumina Marketplace</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+
+  <!-- Navbar -->
+  <header class="navbar" id="app-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Lumina<span class="logo-dot"></span></a>
+      <nav class="nav-menu" id="nav-links-menu">
+        <a href="index.html" class="nav-link" data-route="home">Home</a>
+        <a href="services.html" class="nav-link" data-route="services">Browse Services</a>
+        <a href="about.html" class="nav-link" data-route="about">About Us</a>
+        <a href="contact.html" class="nav-link active" data-route="contact">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Get Started</a>
+      </nav>
+      <button class="hamburger" id="nav-hamburger-toggle" aria-label="Toggle Navigation Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <!-- Contact Page Hero -->
+    <section style="padding: 80px 0 40px 0; text-align: center; background: radial-gradient(circle at 50% 0%, rgba(224,231,255,0.5) 0%, transparent 60%);">
+      <div class="container">
+        <span class="section-tag">Say Hello</span>
+        <h1 style="font-size: 48px; margin: 16px 0 12px 0;">Get in Touch</h1>
+        <p style="color: var(--text-light); font-size: 18px; max-width: 500px; margin: 0 auto;">Have a project in mind or a question? We'd love to hear from you. Our team typically responds within a few hours.</p>
+      </div>
+    </section>
+
+    <!-- Contact Layout -->
+    <section class="section-padding" style="padding-top: 40px;">
+      <div class="container">
+        <div class="contact-layout">
+          
+          <!-- Contact Info Panel -->
+          <div class="contact-info-panel">
+            <h2>Contact Details</h2>
+            <p>Reach us through any of the channels below or fill out the form and we'll reply directly to your inbox.</p>
+            
+            <div class="contact-cards-list">
+              <div class="contact-mini-card">
+                <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="contact-card-details">
+                  <h4>Email Support</h4>
+                  <p>hello@luminamarket.com</p>
+                </div>
+              </div>
+              <div class="contact-mini-card">
+                <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="contact-card-details">
+                  <h4>Phone Line</h4>
+                  <p>+1 (800) 450-9831</p>
+                </div>
+              </div>
+              <div class="contact-mini-card">
+                <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="contact-card-details">
+                  <h4>Office Address</h4>
+                  <p>120 Science Pkwy, Ste 302<br>San Francisco, CA 94105</p>
+                </div>
+              </div>
+              <div class="contact-mini-card">
+                <div class="contact-card-icon"><i class="fa-solid fa-clock"></i></div>
+                <div class="contact-card-details">
+                  <h4>Business Hours</h4>
+                  <p>Mon–Fri: 9am – 6pm PST</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social links inside panel -->
+            <div style="margin-top: 36px; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 24px;">
+              <p style="color: rgba(255,255,255,0.7); font-size: 13px; margin-bottom: 16px;">Follow us on social media</p>
+              <div style="display: flex; gap: 12px;">
+                <a href="#" aria-label="Twitter" style="width: 36px; height: 36px; background: rgba(255,255,255,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; transition: background var(--transition-fast); text-decoration: none;"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn" style="width: 36px; height: 36px; background: rgba(255,255,255,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; transition: background var(--transition-fast); text-decoration: none;"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="Instagram" style="width: 36px; height: 36px; background: rgba(255,255,255,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; transition: background var(--transition-fast); text-decoration: none;"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Dribbble" style="width: 36px; height: 36px; background: rgba(255,255,255,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; transition: background var(--transition-fast); text-decoration: none;"><i class="fa-brands fa-dribbble"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Form Card -->
+          <div class="contact-form-card">
+            <h2>Send a Message</h2>
+            <p>Our response team typically gets back within 12 hours. All fields marked with <span style="color: var(--danger); font-weight: 700;">*</span> are required.</p>
+            
+            <form id="contact-form-element" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <input type="text" id="contact-name" class="form-input" placeholder=" " required>
+                  <label for="contact-name" class="form-label">Full Name <span style="color:var(--danger)">*</span></label>
+                  <div class="form-error-msg"><i class="fa-solid fa-circle-exclamation"></i> Please enter your name</div>
+                </div>
+                
+                <div class="form-group">
+                  <input type="email" id="contact-email" class="form-input" placeholder=" " required>
+                  <label for="contact-email" class="form-label">Email Address <span style="color:var(--danger)">*</span></label>
+                  <div class="form-error-msg" id="email-error-msg"><i class="fa-solid fa-circle-exclamation"></i> Please enter a valid email</div>
+                </div>
+                
+                <div class="form-group form-group-full">
+                  <input type="text" id="contact-subject" class="form-input" placeholder=" " required>
+                  <label for="contact-subject" class="form-label">Subject <span style="color:var(--danger)">*</span></label>
+                  <div class="form-error-msg"><i class="fa-solid fa-circle-exclamation"></i> Subject is required</div>
+                </div>
+                
+                <!-- Budget / Service Type -->
+                <div class="form-group form-group-full">
+                  <select id="contact-service" class="form-input" style="cursor: pointer; appearance: none; background-image: url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;%2364748b&quot;><path d=&quot;M8 10L3 5h10l-5 5z&quot;/></svg>'); background-repeat: no-repeat; background-position: right 14px center; background-size: 16px;">
+                    <option value="" disabled selected>Select a service type (optional)</option>
+                    <option value="design">UI/UX & Brand Design</option>
+                    <option value="development">Web Development</option>
+                    <option value="writing">Copywriting & Content</option>
+                    <option value="video">Video & Motion</option>
+                    <option value="marketing">Digital Marketing / SEO</option>
+                    <option value="other">Other / General Inquiry</option>
+                  </select>
+                  <label for="contact-service" class="form-label" style="top: 0; font-size: 12px; font-weight: 600; color: var(--primary); background-color: #fff; padding: 0 6px; left: 12px;">Service Type</label>
+                </div>
+
+                <div class="form-group form-group-full">
+                  <textarea id="contact-message" class="form-input" placeholder=" " required style="min-height: 160px;"></textarea>
+                  <label for="contact-message" class="form-label">How can we help you? <span style="color:var(--danger)">*</span></label>
+                  <div class="form-error-msg"><i class="fa-solid fa-circle-exclamation"></i> Message content cannot be empty</div>
+                </div>
+              </div>
+              
+              <!-- Submit button with loading animation -->
+              <button type="submit" class="btn btn-primary" id="contact-submit-btn" style="width: 100%; font-size: 16px; padding: 16px 24px;">
+                <span id="btn-text">Send Message <i class="fa-solid fa-paper-plane"></i></span>
+              </button>
+
+              <p style="font-size: 12px; color: var(--text-muted); text-align: center; margin-top: 16px;">
+                <i class="fa-solid fa-lock" style="margin-right: 4px;"></i>
+                Your information is protected and will never be shared with third parties.
+              </p>
+            </form>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Quick Section -->
+    <section class="section-padding" style="background-color: #ffffff; border-top: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Quick Answers</span>
+          <h2 class="section-title">Common Questions</h2>
+          <p class="section-desc">Before reaching out, check if your question is answered here.</p>
+        </div>
+        <div class="faq-list" style="max-width: 760px; margin: 0 auto;">
+          <div class="faq-item" data-index="0">
+            <button class="faq-question">
+              <span>How does the vetting process for sellers work?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Every seller application goes through a 3-stage screening: portfolio quality review, skill demonstration test, and a background verification check. Only the top 12% of applicants are accepted onto the platform.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" data-index="1">
+            <button class="faq-question">
+              <span>How long does delivery typically take?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Delivery times vary per service and package tier. Most services range from 2 to 12 business days. You can find exact delivery timelines on each individual service listing page.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" data-index="2">
+            <button class="faq-question">
+              <span>What if I'm not satisfied with the delivered work?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>All packages include a revision policy. If revisions are exhausted and you're still not satisfied, our dispute resolution team steps in. We have a full refund guarantee for orders where sellers fail to deliver what was specified.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" data-index="3">
+            <button class="faq-question">
+              <span>Can I request a custom quote for a large project?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Absolutely. Use the contact form above and select "Other / General Inquiry" as the service type. Our project matching team will review your brief and connect you with the most suitable sellers for a custom proposal.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="toast-container" id="toast-notifications-container"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Lumina<span class="logo-dot"></span></a>
+        <p>A hand-crafted creative marketplace connecting ambitious businesses with premium freelance professionals.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          <a href="#" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-title">Marketplace</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="services.html?category=design">UI/UX Design</a></li>
+          <li><a href="services.html?category=development">Web Development</a></li>
+          <li><a href="services.html?category=writing">Copywriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+          <li><a href="contact.html">Career Openings</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Stay Updated</h4>
+        <div class="newsletter-form">
+          <p>Subscribe to our weekly creative digests and design trend audits.</p>
+          <form id="newsletter-form-element">
+            <div class="newsletter-input-group">
+              <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+              <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lumina Marketplace Inc. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="services.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

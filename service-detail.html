@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Service Details - View full listing information, pricing packages, reviews and seller profile on Lumina.">
+  <title>Service Details | Lumina Marketplace</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="service-detail">
+
+  <!-- Navbar -->
+  <header class="navbar" id="app-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Lumina<span class="logo-dot"></span></a>
+      <nav class="nav-menu" id="nav-links-menu">
+        <a href="index.html" class="nav-link" data-route="home">Home</a>
+        <a href="services.html" class="nav-link active" data-route="services">Browse Services</a>
+        <a href="about.html" class="nav-link" data-route="about">About Us</a>
+        <a href="contact.html" class="nav-link" data-route="contact">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Get Started</a>
+      </nav>
+      <button class="hamburger" id="nav-hamburger-toggle" aria-label="Toggle Navigation Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="section-padding">
+      <div class="container">
+        <!-- Rendered by app.js using URL param ?id=srv-XX -->
+        <div class="details-layout" id="service-details-layout-container">
+          <!-- Loading placeholder -->
+          <div style="text-align:center; padding: 80px 20px; grid-column: 1/-1;">
+            <div style="width: 48px; height: 48px; border: 4px solid var(--border-light); border-top-color: var(--primary); border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto 20px auto;"></div>
+            <p style="color: var(--text-light);">Loading service details...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast-container" id="toast-notifications-container"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Lumina<span class="logo-dot"></span></a>
+        <p>A hand-crafted creative marketplace connecting ambitious businesses with premium freelance professionals.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          <a href="#" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-title">Marketplace</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="services.html?category=design">UI/UX Design</a></li>
+          <li><a href="services.html?category=development">Web Development</a></li>
+          <li><a href="services.html?category=writing">Copywriting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Stay Updated</h4>
+        <div class="newsletter-form">
+          <p>Subscribe to our weekly creative digests.</p>
+          <form id="newsletter-form-element">
+            <div class="newsletter-input-group">
+              <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+              <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lumina Marketplace Inc. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+
+  <script src="services.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
